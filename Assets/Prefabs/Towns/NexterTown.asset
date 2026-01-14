@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e5d77ff18e99484eb531cfa826f17a3, type: 3}
+  m_Name: NexterTown
+  m_EditorClassIdentifier: 
+  townName: Nexter Town
+  description: The second best town to start it
+  adjacentTowns:
+  - location: {fileID: 11400000, guid: caf7a29b448501845989317365862a6a, type: 2}
+    distance: 4
+    timeTaken: 0
+  - location: {fileID: 11400000, guid: 3ba80a6e9d83b3e4cb49d2b1e32249f1, type: 2}
+    distance: 5
+    timeTaken: 0
+  itemsAvailable:
+    originTown: {fileID: 0}
+    AllItemsAvailable:
+    - item: {fileID: 11400000, guid: 336330e57dd9c214583ddb42af0046db, type: 2}
+      upRotationChance: 0
+      downRotationChance: 0
+      available: 1
+      switching: 0
+      trackDays: 0
+    - item: {fileID: 11400000, guid: 7bd410c8bee91574eb7afd4113d827e4, type: 2}
+      upRotationChance: 30
+      downRotationChance: 40
+      available: 1
+      switching: 0
+      trackDays: 0
+    - item: {fileID: 11400000, guid: 4520bb97121fad945b7233080d477bd9, type: 2}
+      upRotationChance: 0
+      downRotationChance: 0
+      available: 1
+      switching: 0
+      trackDays: 0
+    - item: {fileID: 11400000, guid: ebb80f8c49b446146979745bdf30025f, type: 2}
+      upRotationChance: 0
+      downRotationChance: 0
+      available: 1
+      switching: 0
+      trackDays: 0
+    - item: {fileID: 11400000, guid: 0f4c24ce5f7a43941ab4267b960c3aa5, type: 2}
+      upRotationChance: 0
+      downRotationChance: 0
+      available: 1
+      switching: 0
+      trackDays: 0
+    - item: {fileID: 11400000, guid: dbf9a4545e649294e85d4011f2445af2, type: 2}
+      upRotationChance: 10
+      downRotationChance: 0
+      available: 0
+      switching: 0
+      trackDays: 0
+    - item: {fileID: 11400000, guid: 146c6fe14d293ad468efb34d797e403e, type: 2}
+      upRotationChance: 20
+      downRotationChance: 400
+      available: 0
+      switching: 0
+      trackDays: 0
+  costController:
+    metalPrice:
+      category: 4
+      price: -50
+      maxPrice: 25
+      minPrice: -75
+      priceIncrement: 0
+      priceDirect: 0
+      directChance: 60
+    lumberPrice:
+      category: 2
+      price: 50
+      maxPrice: 125
+      minPrice: 25
+      priceIncrement: 0
+      priceDirect: 0
+      directChance: 40
+    garmentPrice:
+      category: 3
+      price: 0
+      maxPrice: 50
+      minPrice: 0
+      priceIncrement: 0
+      priceDirect: 0
+      directChance: 20
+    warPrice:
+      category: 0
+      price: 0
+      maxPrice: 50
+      minPrice: 0
+      priceIncrement: 0
+      priceDirect: 0
+      directChance: 30
+    foodPrice:
+      category: 1
+      price: 15
+      maxPrice: 25
+      minPrice: -35
+      priceIncrement: 0
+      priceDirect: 0
+      directChance: 40
+  cartsAvailable:
+    availableUpgrades: []
+    sellableUpgrades: []
+    originTown: {fileID: 0}
+    dayCounter: 0

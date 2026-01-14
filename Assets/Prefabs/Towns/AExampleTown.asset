@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6e5d77ff18e99484eb531cfa826f17a3, type: 3}
+  m_Name: AExampleTown
+  m_EditorClassIdentifier: 
+  townName: Town
+  description: 
+  adjacentTowns: []
+  itemsAvailable:
+    originTown: {fileID: 0}
+    AllItemsAvailable:
+    - item: {fileID: 0}
+      upRotationChance: 0
+      downRotationChance: 0
+      available: 0
+      switching: 0
+      trackDays: 0
+  costController:
+    metalPrice:
+      category: 0
+      price: 0
+      maxPrice: 0
+      minPrice: 0
+      priceIncrement: 0
+      priceDirect: 0
+      directChance: 0
+    lumberPrice:
+      category: 0
+      price: 0
+      maxPrice: 0
+      minPrice: 0
+      priceIncrement: 0
+      priceDirect: 0
+      directChance: 0
+    garmentPrice:
+      category: 0
+      price: 0
+      maxPrice: 0
+      minPrice: 0
+      priceIncrement: 0
+      priceDirect: 0
+      directChance: 0
+    warPrice:
+      category: 0
+      price: 0
+      maxPrice: 0
+      minPrice: 0
+      priceIncrement: 0
+      priceDirect: 0
+      directChance: 0
+    foodPrice:
+      category: 0
+      price: 0
+      maxPrice: 0
+      minPrice: 0
+      priceIncrement: 0
+      priceDirect: 0
+      directChance: 0
+  cartsAvailable:
+    availableUpgrades:
+    - {fileID: 0}
+    - {fileID: 0}
+    - {fileID: 0}
+    sellableUpgrades: []
+    originTown: {fileID: 0}
+    dayCounter: 0
